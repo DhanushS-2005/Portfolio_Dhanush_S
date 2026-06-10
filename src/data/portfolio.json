@@ -1,0 +1,216 @@
+{
+  "personal": {
+    "name": "Dhanush S",
+    "title": "Frontend Developer",
+    "subtitle": "React Developer",
+    "email": "dhanushdhanush1357@gmail.com",
+    "phone": "+91 98765 43210",
+    "location": "Tamil Nadu, India",
+    "github": "https://github.com/DhanushS-2005",
+    "linkedin": "https://www.linkedin.com/in/dhanush-s-b9887b301/",
+    "resume": "/public/DHANUSH S (Java FUll Stack Role).pdf",
+    "bio": "I'm a Full Stack Java Developer passionate about building modern web applications. Skilled in Java, Spring Boot, React, JavaScript, HTML, CSS, and databases, I enjoy transforming ideas into responsive, efficient, and user-friendly solutions while continuously learning new technologies.",
+    "objective": "To secure a challenging Java Full Stack Developer role where I can leverage my skills in Java, Spring Boot, React, and modern web technologies to build scalable applications, while continuously learning and growing in a collaborative environment.",
+    "taglines": [
+      "Full Stack Developer",
+      "Java Developer",
+      "React Enthusiast",
+      "UI/UX Explorer",
+      "Problem Solver"
+    ]
+  },
+  "skills": [
+    { "name": "HTML5", "level": 92, "category": "core", "icon": "FaHtml5", "color": "#E34F26" },
+    { "name": "CSS3", "level": 88, "category": "core", "icon": "FaCss3Alt", "color": "#1572B6" },
+    { "name": "JavaScript", "level": 82, "category": "core", "icon": "FaJs", "color": "#F7DF1E" },
+    { "name": "React", "level": 80, "category": "framework", "icon": "FaReact", "color": "#61DAFB" },
+    { "name": "Bootstrap", "level": 85, "category": "framework", "icon": "FaBootstrap", "color": "#7952B3" },
+    { "name": "Tailwind CSS", "level": 78, "category": "framework", "icon": "SiTailwindcss", "color": "#38B2AC" },
+    { "name": "Git & GitHub", "level": 75, "category": "tools", "icon": "FaGithub", "color": "#F05032" },
+    { "name": "JSON", "level": 88, "category": "core", "icon": "SiJson", "color": "#000000" },
+    { "name": "Responsive Design", "level": 90, "category": "design", "icon": "FaMobileAlt", "color": "#8B5CF6" },
+    { "name": "VS Code", "level": 90, "category": "tools", "icon": "SiVisualstudiocode", "color": "#007ACC" },
+    { "name": "Java", "level": 78, "category": "core", "icon": "FaJava", "color": "#007396" },
+    { "name": "Spring Boot", "level": 75, "category": "core", "icon": "SiSpringboot", "color": "#6DB33F" },
+    { "name": "MySQL", "level": 80, "category": "core", "icon": "SiMysql", "color": "#4479A1" },
+    {"name": "jQuery","level": 75,"category": "framework","icon": "SiJquery","color": "#0769AD"}
+  ],
+  "timeline": [
+    {
+    "year": "2020",
+    "title": "Completed 10th Standard",
+    "description": "Successfully completed SSLC and built a strong foundation in academics while developing an interest in computers and technology.",
+    "icon": "graduation",
+    "color": "#6366F1"
+  },
+  {
+    "year": "2022",
+    "title": "Completed 12th Standard",
+    "description": "Completed Higher Secondary Education and strengthened analytical, mathematical, and problem-solving skills that inspired me to pursue Computer Science.",
+    "icon": "star",
+    "color": "#8B5CF6"
+  },
+  {
+    "year": "2023",
+    "title": "Started My Coding Journey",
+    "description": "Began learning programming and web development technologies including HTML, CSS, JavaScript, React, Bootstrap, Tailwind CSS, Java, and MySQL while building practical projects.",
+    "icon": "code",
+    "color": "#06B6D4"
+  },
+  {
+    "year": "2026",
+    "title": "Graduated in Computer Science & Engineering",
+    "description": "Successfully completed my Bachelor of Engineering in Computer Science and Engineering, gaining strong technical knowledge and hands-on project experience.",
+    "icon": "graduation",
+    "color": "#EC4899"
+  },
+  {
+    "year": "2026",
+    "title": "Internship Experience",
+    "description": "Worked on real-world development projects, collaborated with teams, and gained practical industry experience while applying modern software development practices.",
+    "icon": "rocket",
+    "color": "#F59E0B"
+  },
+  {
+    "year": "2026",
+    "title": "Ready for Professional Career",
+    "description": "Prepared to begin my professional journey as a Frontend Developer and Java Full Stack Developer with expertise in modern web technologies and software development.",
+    "icon": "star",
+    "color": "#10B981"
+  }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Spam Mail Detector",
+      "description": "An AI-powered spam email detection web app using machine learning. Analyzes email content in real-time and classifies messages as spam or legitimate with high accuracy.",
+      "longDescription": "Built a full-featured spam detection application that integrates a machine learning backend with a sleek React frontend. Features include real-time classification, confidence scoring, email history, and a dashboard with spam statistics.",
+      "image": "/projects/spam-detector.jpg",
+      "technologies": ["React", "JavaScript", "Python", "Bootstrap", "CSS3"],
+      "github": "https://github.com/dhanushs/spam-detector",
+      "live": "#",
+      "category": ["React", "JavaScript", "Bootstrap"],
+      "featured": true,
+      "color": "#EF4444"
+    },
+    {
+      "id": 2,
+      "title": "Booksy – Digital Library",
+      "description": "A modern digital library platform with book browsing, search functionality, wishlist management, reading progress tracker, and personalized recommendations.",
+      "longDescription": "Booksy is a feature-rich digital library app built with React. It supports search/filter by genre, author, and rating. Users can manage their reading list, track progress, and get book recommendations.",
+      "image": "/projects/booksy.jpg",
+      "technologies": ["React", "Tailwind CSS", "JSON", "JavaScript"],
+      "github": "https://github.com/dhanushs/booksy",
+      "live": "#",
+      "category": ["React", "Tailwind CSS", "JavaScript"],
+      "featured": true,
+      "color": "#8B5CF6"
+    },
+    {
+      "id": 3,
+      "title": "Netflix Clone",
+      "description": "A pixel-perfect Netflix UI clone featuring a dynamic hero banner, category carousels, hover previews, and responsive layout matching Netflix's original design.",
+      "longDescription": "A full Netflix UI clone with React, featuring movie carousels, category sections, hover card previews, and a polished dark theme. Integrated with TMDB API for real movie data.",
+      "image": "/projects/netflix.jpg",
+      "technologies": ["React", "CSS3", "JavaScript", "API"],
+      "github": "https://github.com/dhanushs/netflix-clone",
+      "live": "#",
+      "category": ["React", "JavaScript", "CSS3"],
+      "featured": true,
+      "color": "#E50914"
+    },
+    {
+      "id": 4,
+      "title": "Quiz Website",
+      "description": "An interactive quiz platform with multiple categories, timer-based questions, score tracking, leaderboard, and beautiful animated UI with instant feedback.",
+      "longDescription": "A comprehensive quiz application with multiple difficulty levels, subject categories, and a countdown timer. Features include score analytics, review mode, and animated transitions between questions.",
+      "image": "/projects/quiz.jpg",
+      "technologies": ["JavaScript", "HTML5", "CSS3", "JSON"],
+      "github": "https://github.com/dhanushs/quiz-app",
+      "live": "#",
+      "category": ["JavaScript", "HTML5", "CSS3"],
+      "featured": false,
+      "color": "#F59E0B"
+    },
+    {
+      "id": 5,
+      "title": "Event Invitation Website",
+      "description": "A visually stunning event invitation page with animated countdown timer, RSVP form, event schedule, venue map integration, and guest management features.",
+      "longDescription": "An elegant event invitation website with real-time countdown, interactive RSVP form, animated timeline of event schedule, and responsive design perfect for weddings, tech conferences, and parties.",
+      "image": "/projects/event.jpg",
+      "technologies": ["HTML5", "CSS3", "JavaScript", "Bootstrap"],
+      "github": "https://github.com/dhanushs/event-invitation",
+      "live": "#",
+      "category": ["JavaScript", "HTML5", "Bootstrap"],
+      "featured": false,
+      "color": "#EC4899"
+    },
+    {
+      "id": 6,
+      "title": "E-Commerce Website",
+      "description": "A fully functional e-commerce storefront with product listings, cart management, wishlist, product filtering, search, and a sleek checkout flow.",
+      "longDescription": "A modern e-commerce web application built with React featuring product catalog, advanced filtering, shopping cart, wishlist, and user authentication. Supports JSON-based product data management.",
+      "image": "/projects/ecommerce.jpg",
+      "technologies": ["React", "Bootstrap", "JavaScript", "JSON"],
+      "github": "https://github.com/dhanushs/ecommerce",
+      "live": "#",
+      "category": ["React", "Bootstrap", "JavaScript"],
+      "featured": true,
+      "color": "#10B981"
+    },
+    {
+      "id": 7,
+      "title": "Cricket Scoring Website",
+      "description": "A real-time cricket scoring application with live scoreboard, ball-by-ball commentary, player statistics, over summaries, and match history tracking.",
+      "longDescription": "A dynamic cricket scoring app that tracks live match scores, player performances, over-by-over statistics, and generates match summaries. Features beautiful scorecard UI and match history.",
+      "image": "/projects/cricket.jpg",
+      "technologies": ["JavaScript", "HTML5", "CSS3", "JSON"],
+      "github": "https://github.com/dhanushs/cricket-scorer",
+      "live": "#",
+      "category": ["JavaScript", "HTML5", "CSS3"],
+      "featured": false,
+      "color": "#06B6D4"
+    }
+  ],
+  "currentLearning": [
+    { "title": "Advanced React", "description": "Custom hooks, context API, performance optimization, and advanced patterns", "progress": 65, "icon": "⚛️", "color": "#61DAFB" },
+    {
+  "title": "Java",
+  "description": "Object-Oriented Programming, Collections Framework, Exception Handling, and Core Java concepts",
+  "progress": 78,
+  "icon": "☕",
+  "color": "#007396"
+},
+    {
+  "title": "Spring Boot",
+  "description": "REST APIs, MVC Architecture, Dependency Injection, and Backend Development",
+  "progress": 75,
+  "icon": "🍃",
+  "color": "#6DB33F"
+},
+    { "title": "Data Structures & Algorithms", "description": "Problem solving with arrays, trees, graphs, and dynamic programming", "progress": 45, "icon": "🧠", "color": "#EC4899" }
+  ],
+  "strengths": [
+    { "title": "Quick Learner", "description": "Rapidly pick up new technologies, frameworks, and tools with minimal guidance.", "icon": "⚡", "color": "#F59E0B" },
+    { "title": "Problem Solver", "description": "Break down complex problems into manageable solutions with creative thinking.", "icon": "🔍", "color": "#6366F1" },
+    { "title": "Team Player", "description": "Collaborate effectively, communicate clearly, and contribute positively to team culture.", "icon": "🤝", "color": "#10B981" },
+    { "title": "Passionate Developer", "description": "Genuinely passionate about frontend development, clean code, and user experience.", "icon": "💻", "color": "#EC4899" },
+    { "title": "Detail Oriented", "description": "Meticulous attention to UI details, pixel-perfect design, and accessibility standards.", "icon": "🎯", "color": "#06B6D4" },
+    { "title": "Self-Motivated", "description": "Proactively seek out new challenges and learning opportunities outside classroom.", "icon": "🚀", "color": "#8B5CF6" }
+  ],
+  "certifications": [
+    { "id": 1, "title": "Responsive Web Design", "issuer": "freeCodeCamp", "date": "2023", "color": "#0A0A23", "icon": "🏆" },
+    { "id": 2, "title": "JavaScript Algorithms & Data Structures", "issuer": "freeCodeCamp", "date": "2023", "color": "#0A0A23", "icon": "🥇" },
+    { "id": 3, "title": "React – The Complete Guide", "issuer": "Udemy", "date": "2023", "color": "#EC5252", "icon": "⚛️" },
+    { "id": 4, "title": "Frontend Web Development", "issuer": "Coursera", "date": "2022", "color": "#0056D2", "icon": "🎓" }
+  ],
+  "education": [
+    {
+      "degree": "B.E. – Computer Science & Engineering",
+      "institution": "Anna University",
+      "period": "2022 – 2026",
+      "grade": "CGPA: 7.8",
+      "description": "Core subjects: Data Structures, Algorithms, DBMS, OS, Computer Networks, Software Engineering"
+    }
+  ]
+}
