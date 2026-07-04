@@ -47,7 +47,6 @@ function App() {
               <Projects darkMode={darkMode} />
               <CurrentLearning darkMode={darkMode} />
               <WhyHireMe darkMode={darkMode} />
-              <Terminal darkMode={darkMode} />
               <Certifications darkMode={darkMode} />
               <Contact darkMode={darkMode} />
             </main>

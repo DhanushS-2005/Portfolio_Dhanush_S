@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { FiSun, FiMoon, FiMenu, FiX } from 'react-icons/fi'
+import data from '../data/portfolio.json'
 
 const navLinks = [
   { label: 'Home', href: '#hero' },
@@ -104,8 +105,8 @@ export default function Navbar({ darkMode, setDarkMode }) {
 
             {/* Resume */}
             <motion.a
-              href="/resume.pdf"
-              download
+              href={data.personal.resume}
+              download = "DHANUSH_S_RESUME"
               style={{textDecoration: "none"}}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}

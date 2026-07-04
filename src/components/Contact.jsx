@@ -3,6 +3,7 @@ import { motion } from 'framer-motion'
 import { useInView } from 'react-intersection-observer'
 import { FiMail, FiMapPin, FiGithub, FiLinkedin, FiSend, FiCheck } from 'react-icons/fi'
 import data from '../data/portfolio.json'
+import emailjs from "@emailjs/browser";
 
 const contactInfo = [
   { icon: FiMail, label: 'Email', value: data.personal.email, href: `mailto:${data.personal.email}`, color: '#EC4899' },
@@ -19,16 +20,37 @@ export default function Contact({ darkMode }) {
   const handleChange = (e) => setForm({ ...form, [e.target.name]: e.target.value })
 
   const handleSubmit = async (e) => {
-    e.preventDefault()
-    setStatus('sending')
-    // Simulate sending
-    await new Promise(r => setTimeout(r, 1800))
-    setStatus('sent')
-    setTimeout(() => {
-      setStatus('idle')
-      setForm({ name: '', email: '', subject: '', message: '' })
-    }, 4000)
+  e.preventDefault();
+  setStatus("sending");
+
+  try {
+    await emailjs.send(
+      "service_x3k0fih",
+      "template_51ab36e",
+      {
+        from_name: form.name,
+        from_email: form.email,
+        subject: form.subject,
+        message: form.message,
+      },
+      "HcCdKSwqPfi3Ydqr3"
+    );
+
+    setStatus("sent");
+
+    setForm({
+      name: "",
+      email: "",
+      subject: "",
+      message: "",
+    });
+
+    setTimeout(() => setStatus("idle"), 4000);
+  } catch (error) {
+    console.error(error);
+    setStatus("error");
   }
+};
 
   return (
     <section
@@ -80,6 +102,7 @@ export default function Contact({ darkMode }) {
               <div className="space-y-5">
                 {contactInfo.map(({ icon: Icon, label, value, href, color }) => (
                   <motion.a
+                    style={{textDecoration: "none"}}
                     key={label}
                     href={href}
                     target={href.startsWith('http') ? '_blank' : '_self'}

@@ -34,11 +34,11 @@ function ProjectCard({ project, darkMode, onClick }) {
         style={{ background: `linear-gradient(135deg, ${project.color}30, ${project.color}10)` }}
       >
         <div className="text-6xl">{
-          project.id === 1 ? '🛡️' :
-          project.id === 2 ? '📚' :
-          project.id === 3 ? '🎬' :
-          project.id === 4 ? '❓' :
-          project.id === 5 ? '🎉' :
+          project.id === 1 ? '📚' :
+          project.id === 2 ? '🛡️' :
+          project.id === 3 ? '📝' :
+          project.id === 4 ? '🌊' :
+          project.id === 5 ? '🏫' :
           project.id === 6 ? '🛍️' : '🏏'
         }</div>
         {/* Hover overlay */}
@@ -174,13 +174,9 @@ function ProjectModal({ project, onClose, darkMode }) {
 
             {/* Buttons */}
             <div className="flex gap-4">
-              <a href={project.github} target="_blank" rel="noopener noreferrer"
+              <a href={project.github} style={{textDecoration: "none", color: "green"}} target="_blank" rel="noopener noreferrer"
                 className="flex items-center gap-2 btn-outline px-6 py-2.5 text-sm">
                 <FiGithub /> GitHub
-              </a>
-              <a href={project.live} target="_blank" rel="noopener noreferrer"
-                className="flex items-center gap-2 btn-primary px-6 py-2.5 text-sm">
-                <span><FiExternalLink className="inline mr-1" />Live Demo</span>
               </a>
             </div>
           </div>

@@ -17,55 +17,73 @@ function CertModal({ cert, onClose, darkMode }) {
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
       className="fixed inset-0 z-50 flex items-center justify-center p-4"
-      style={{ background: 'rgba(0,0,0,0.85)', backdropFilter: 'blur(10px)' }}
+      style={{
+        background: "rgba(0,0,0,0.85)",
+        backdropFilter: "blur(10px)",
+      }}
       onClick={onClose}
     >
       <motion.div
         initial={{ scale: 0.8, opacity: 0, y: 30 }}
         animate={{ scale: 1, opacity: 1, y: 0 }}
         exit={{ scale: 0.8, opacity: 0, y: 30 }}
-        onClick={e => e.stopPropagation()}
-        className={`relative max-w-lg w-full rounded-2xl overflow-hidden shadow-2xl ${
-          darkMode ? 'border border-white/10' : ''
+        onClick={(e) => e.stopPropagation()}
+        className={`relative w-full max-w-5xl rounded-2xl overflow-hidden shadow-2xl ${
+          darkMode ? "bg-dark-800 border border-white/10" : "bg-white"
         }`}
       >
-        {/* Certificate preview */}
-        <div className="p-12 text-center relative overflow-hidden"
-          style={{ background: `linear-gradient(135deg, ${cert.color}dd, ${cert.color}99)` }}>
-          {/* Decorative elements */}
-          <div className="absolute top-4 left-4 w-20 h-20 rounded-full opacity-20"
-            style={{ border: '2px solid rgba(255,255,255,0.5)' }} />
-          <div className="absolute bottom-4 right-4 w-32 h-32 rounded-full opacity-10"
-            style={{ border: '3px solid rgba(255,255,255,0.5)' }} />
+        {/* Close Button */}
+        <button
+          onClick={onClose}
+          className="absolute top-4 right-4 z-20 p-2 rounded-full bg-black/50 text-white hover:bg-black/70"
+        >
+          <FiX size={20} />
+        </button>
 
-          <div className="text-5xl mb-4">{cert.icon}</div>
-          <h3 className="text-xl font-bold text-white font-display mb-2">{cert.title}</h3>
-          <p className="text-white/80 text-sm mb-1">Issued by {cert.issuer}</p>
-          <p className="text-white/60 text-xs">Completed {cert.date}</p>
-
-          {/* Seal */}
-          <div className="mt-6 flex items-center justify-center">
-            <div className="w-16 h-16 rounded-full flex items-center justify-center border-2 border-white/30"
-              style={{ background: 'rgba(255,255,255,0.15)' }}>
-              <FiAward size={24} className="text-white" />
-            </div>
-          </div>
+        {/* Certificate Image */}
+        <div className="p-4 flex justify-center">
+          <img
+            src={cert.image}
+            alt={cert.title}
+            className="w-[450px] max-w-full rounded-xl shadow-2xl object-contain"
+          />
         </div>
 
-        {/* Footer */}
-        <div className={`p-6 text-center ${darkMode ? 'bg-dark-700' : 'bg-white'}`}>
-          <p className={`text-sm ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
-            This certificate validates proficiency in <strong className={darkMode ? 'text-white' : 'text-slate-800'}>{cert.title}</strong>
+        {/* Details */}
+        <div
+          className={`p-6 border-t ${
+            darkMode
+              ? "bg-dark-700 border-white/10"
+              : "bg-white border-slate-200"
+          }`}
+        >
+          <h2
+            className={`text-2xl font-bold ${
+              darkMode ? "text-white" : "text-slate-800"
+            }`}
+          >
+            {cert.title}
+          </h2>
+
+          <p
+            className={`mt-2 ${
+              darkMode ? "text-slate-300" : "text-slate-600"
+            }`}
+          >
+            <strong>Issued by:</strong> {cert.issuer}
+          </p>
+
+          <p
+            className={`${
+              darkMode ? "text-slate-400" : "text-slate-500"
+            }`}
+          >
+            <strong>Completed:</strong> {cert.date}
           </p>
         </div>
-
-        <button onClick={onClose}
-          className="absolute top-4 right-4 p-2 rounded-full bg-black/30 text-white hover:bg-black/50 transition-colors">
-          <FiX size={16} />
-        </button>
       </motion.div>
     </motion.div>
-  )
+  );
 }
 
 export default function Certifications({ darkMode }) {
