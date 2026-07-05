@@ -46,7 +46,10 @@ export default function Timeline({ darkMode }) {
         <div className="relative max-w-4xl mx-auto">
           {/* Center line */}
           <motion.div
-            className="absolute left-1/2 -translate-x-1/2 w-0.5 top-0"
+  className="
+    absolute left-10 top-0 w-0.5
+    md:left-1/2 md:-translate-x-1/2
+  "
             style={{ background: 'linear-gradient(to bottom, #6171f6, #8B5CF6, #EC4899, #06B6D4, #10B981, #F59E0B)' }}
             initial={{ height: 0 }}
             animate={inView ? { height: '100%' } : {}}
@@ -55,16 +58,28 @@ export default function Timeline({ darkMode }) {
 
           {data.timeline.map((item, i) => {
             const isLeft = i % 2 === 0
+
             return (
               <motion.div
                 key={i}
                 initial={{ opacity: 0, x: isLeft ? -60 : 60 }}
                 animate={inView ? { opacity: 1, x: 0 } : {}}
-                transition={{ delay: i * 0.15, duration: 0.7, ease: 'easeOut' }}
-                className={`relative flex items-center mb-12 ${isLeft ? 'flex-row' : 'flex-row-reverse'}`}
+                transition={{ delay: i * 0.15, duration: 0.7 }}
+                className={`
+                  relative flex items-start mb-10
+                  md:items-center
+                  ${isLeft ? "md:flex-row" : "md:flex-row-reverse"}
+                `}
               >
                 {/* Card */}
-                <div className={`w-5/12 ${isLeft ? 'pr-8 text-right' : 'pl-8 text-left'}`}>
+                <div
+                    className={`
+                      w-full pl-16
+                      md:w-5/12
+                      md:pl-0
+                      ${isLeft ? "md:pr-8 md:text-right" : "md:pl-8 md:text-left"}
+                    `}
+                  >
                   <motion.div
                     whileHover={{ scale: 1.03, y: -3 }}
                     className={`relative rounded-2xl p-6 group cursor-default transition-all duration-300 ${
@@ -92,7 +107,13 @@ export default function Timeline({ darkMode }) {
                 </div>
 
                 {/* Center icon */}
-                <div className="absolute left-1/2 -translate-x-1/2 z-10">
+                <div
+                    className="
+                      absolute left-4 top-4
+                      md:left-1/2 md:-translate-x-1/2
+                      z-10
+                    "
+                  >
                   <motion.div
                     whileHover={{ scale: 1.2, rotate: 10 }}
                     className="w-12 h-12 rounded-full flex items-center justify-center text-xl shadow-lg border-2 border-dark-800"
@@ -103,7 +124,7 @@ export default function Timeline({ darkMode }) {
                 </div>
 
                 {/* Empty spacer */}
-                <div className="w-5/12" />
+                <div className="hidden md:block md:w-5/12" />
               </motion.div>
             )
           })}

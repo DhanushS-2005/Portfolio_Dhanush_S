@@ -202,7 +202,7 @@
         "Bootstrap",
         "CSS3"
       ],
-      "github": "https://github.com/dhanushs/spam-detector",
+      "github": "https://github.com/DhanushS-2005/Spam-Email-Detector.git",
       "live": "#",
       "category": [
         "React",
@@ -230,7 +230,7 @@
         "Maven",
         "Git"
       ],
-      "github": "https://github.com/DhanushS-2005/secure-todo",
+      "github": "https://github.com/DhanushS-2005/Secure-Todo.git",
       "live": "#",
       "category": [
         "Spring Boot",
@@ -258,7 +258,7 @@
         "NumPy",
         "Matplotlib"
       ],
-      "github": "https://github.com/DhanushS-2005/flood-impact-analysis",
+      "github": "https://github.com/DhanushS-2005/FLOOD-PROJECT.git",
       "live": "#",
       "category": [
         "React",
@@ -269,19 +269,18 @@
     },
     {
       "id": 5,
-      "title": "College Website",
-      "description": "A modern and responsive college website built with React, featuring academic information, departments, courses, events, faculty, and admission details.",
-      "longDescription": "Developed a fully responsive college website using React with a clean and user-friendly interface. The application includes multiple pages such as Home, About, Departments, Courses, Faculty, Events, Gallery, Contact, and Admission. Implemented reusable React components, client-side routing, responsive layouts, and interactive UI elements to provide an engaging user experience.",
-      "image": "/projects/college-website.jpg",
+      "title": "Emojipedia",
+      "description": "A responsive React application that displays emoji meanings with a clean and interactive user interface.",
+      "longDescription": "Developed an Emojipedia web application using React that allows users to browse and understand the meanings of various emojis. The project utilizes reusable React components, props, and array mapping to dynamically render emoji cards. Designed a responsive and modern interface to provide a simple and engaging user experience while demonstrating core React concepts.",
+      "image": "/projects/emojipedia.jpg",
       "technologies": [
         "React",
         "JavaScript",
         "HTML5",
         "CSS3",
-        "Bootstrap",
-        "React Router"
+        "Bootstrap"
       ],
-      "github": "https://github.com/DhanushS-2005/My-College_Website",
+      "github": "https://github.com/DhanushS-2005/emoji",
       "live": "#",
       "category": [
         "React",
@@ -289,7 +288,7 @@
         "Bootstrap"
       ],
       "featured": false,
-      "color": "#0EA5E9"
+      "color": "#F59E0B"
     }
   ],
   "currentLearning": [
@@ -361,52 +360,52 @@
     }
   ],
   "certifications": [
- {
-  "id": 1,
-  "title": "Full Stack Developer Intern",
-  "issuer": "Infinity Cosmos Technologies",
-  "date": "2025",
-  "color": "#0A0A23",
-  "icon": "💼",
-  "image": "/certificates/intership.jpg"
-},
-{
-  "id": 2,
-  "title": "Value Added Course (Full Stack with Java)",
-  "issuer": "Edureka Learning Center",
-  "date": "2024",
-  "color": "#0A0A23",
-  "icon": "☕",
-  "image": "/certificates/fullstack-java.jpg"
-},
-{
-  "id": 3,
-  "title": "AI - Foundations",
-  "issuer": "Oracle",
-  "date": "2025",
-  "color": "#EC5252",
-  "icon": "🤖",
-  "image": "/certificates/oracle-ai-foundations.jpg"
-},
-{
-  "id": 4,
-  "title": "Generative AI",
-  "issuer": "Oracle",
-  "date": "2025",
-  "color": "#0056D2",
-  "icon": "✨",
-  "image": "/certificates/oracle-genai.jpg"
-},
-{
-  "id": 5,
-  "title": "Full Stack Course Completion",
-  "issuer": "Udemy",
-  "date": "2025",
-  "color": "#0056D2",
-  "icon": "🚀",
-  "image": "/certificates/udemy-fullstack.jpg"
-}
-],
+    {
+      "id": 1,
+      "title": "Full Stack Developer Intern",
+      "issuer": "Infinity Cosmos Technologies",
+      "date": "2025",
+      "color": "#0A0A23",
+      "icon": "💼",
+      "image": "/certificates/intership.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Value Added Course (Full Stack with Java)",
+      "issuer": "Edureka Learning Center",
+      "date": "2024",
+      "color": "#0A0A23",
+      "icon": "☕",
+      "image": "/certificates/fullstack-java.jpg"
+    },
+    {
+      "id": 3,
+      "title": "AI - Foundations",
+      "issuer": "Oracle",
+      "date": "2025",
+      "color": "#EC5252",
+      "icon": "🤖",
+      "image": "/certificates/oracle-ai-foundations.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Generative AI",
+      "issuer": "Oracle",
+      "date": "2025",
+      "color": "#0056D2",
+      "icon": "✨",
+      "image": "/certificates/oracle-genai.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Full Stack Course Completion",
+      "issuer": "Udemy",
+      "date": "2025",
+      "color": "#0056D2",
+      "icon": "🚀",
+      "image": "/certificates/udemy-fullstack.jpg"
+    }
+  ],
   "education": [
     {
       "degree": "B.E. – Computer Science & Engineering",
